@@ -26,13 +26,13 @@
   },
   "overrides": {
     "adm-zip": "^0.6.0",
-    "@opentelemetry/core": "^2.8.0"
+    "@azure/monitor-opentelemetry-exporter": "1.0.0-beta.48"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.0.1",
     "@ministryofjustice/frontend": "11.1.0",
     "@ministryofjustice/hmpps-auth-clients": "^2.0.0",
-    "@ministryofjustice/hmpps-azure-telemetry": "0.0.1-alpha.3",
+    "@ministryofjustice/hmpps-azure-telemetry": "2.0.0",
     "@ministryofjustice/hmpps-forge": "file:../packages",
     "@ministryofjustice/hmpps-monitoring": "^2.1.0",
     "@ministryofjustice/hmpps-rest-client": "^2.1.0",
