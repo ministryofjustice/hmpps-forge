@@ -1,4 +1,4 @@
-// eslint-disable-next-line max-classes-per-file
+/* eslint-disable max-classes-per-file */
 import type { CookieMutation, CookieOptions } from '../../framework/types/response.type'
 import type { HookType } from '../../engine/chassis/contracts/runtime/answerHistory.type'
 import type { ResponseBindings } from '../../framework/types/responseBindings.type'
