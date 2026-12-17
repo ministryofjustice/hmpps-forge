@@ -274,7 +274,8 @@ export default function useConnection(): ConnectionState {
 const COOKIE_NAME = '__forgeDevtools'
 
 function connectToInspectedPage(port: chrome.runtime.Port): void {
-  chrome.devtools.inspectedWindow.eval('location.origin', result => {
+  // The callback is typed as a union of argument tuples, which only a rest parameter can accept
+  chrome.devtools.inspectedWindow.eval<string>('location.origin', (...[result]) => {
     if (typeof result !== 'string') {
       port.postMessage({ type: 'connect' })
 

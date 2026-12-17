@@ -1,4 +1,4 @@
-// eslint-disable-next-line max-classes-per-file
+/* eslint-disable max-classes-per-file */
 import type { RequestTraceEvent } from '../contracts/runtime/trace.type'
 import type { RequestSnapshot } from '../../../framework/types/snapshot.type'
 import type { CompilationTraceEvent } from '../contracts/compilation/trace.type'
