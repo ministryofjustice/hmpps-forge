@@ -9,8 +9,8 @@ export default [
   }),
   {
     rules: {
-      'import/prefer-default-export': 'off',
-      'import/no-named-as-default': 'off',
+      'import-x/prefer-default-export': 'off',
+      'import-x/no-named-as-default': 'off',
       'prettier/prettier': [
         'warn',
         {
