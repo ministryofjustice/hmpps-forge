@@ -2,8 +2,8 @@ import { dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 import boundaries from '@boundaries/eslint-plugin'
+import vitest from '@vitest/eslint-plugin'
 import sonarjs from 'eslint-plugin-sonarjs'
-import vitest from 'eslint-plugin-vitest'
 import tseslint from 'typescript-eslint'
 
 const tsconfigRootDir = dirname(fileURLToPath(import.meta.url))
@@ -126,7 +126,6 @@ export default tseslint.config(
       'vitest/no-conditional-expect': 'warn',
       'vitest/no-conditional-tests': 'warn',
       'vitest/no-disabled-tests': 'warn',
-      'vitest/no-done-callback': 'warn',
       'vitest/no-duplicate-hooks': 'warn',
       'vitest/no-focused-tests': 'warn',
       'vitest/no-identical-title': 'warn',
