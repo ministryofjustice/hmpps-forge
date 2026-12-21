@@ -61,8 +61,8 @@
   },
   "devDependencies": {
     "@ministryofjustice/eslint-config-hmpps": "^2.0.0-alpha.3",
-    "@ministryofjustice/hmpps-npm-script-allowlist": "0.1.0",
-    "@playwright/test": "1.66.0",
+    "@ministryofjustice/hmpps-npm-script-allowlist": "0.2.0",
+    "@playwright/test": "1.66.1",
     "@tsconfig/node24": "^24.0.6",
     "@types/bunyan": "^1.8.11",
     "@types/compression": "^1.8.1",
@@ -79,7 +79,7 @@
     "@types/superagent": "^8.1.10",
     "@types/supertest": "^7.2.0",
     "@typescript/native-preview": "^7.0.0-dev.20260412.1",
-    "audit-ci": "^7.1.1",
+    "audit-ci": "^8.0.1",
     "esbuild": "^0.28.1",
     "esbuild-plugin-copy": "^2.1.1",
     "esbuild-plugin-manifest": "^1.0.5",
@@ -87,11 +87,11 @@
     "jsonwebtoken": "^9.0.3",
     "nock": "^15.0.7",
     "pino-pretty": "^13.2.0",
-    "rolldown": "^1.5.0",
+    "rolldown": "^1.5.1",
     "rollup-plugin-sass": "^1.15.3",
-    "sass-embedded": "^1.109.0",
+    "sass-embedded": "^2.1.0",
     "supertest": "^7.3.2",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }
